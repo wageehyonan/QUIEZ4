@@ -1,0 +1,28 @@
+E:\ASP.NET Course\Advanced C#\STUDY\Quez Linq And Advanced\Quez Linq And Advanced\bin\Debug\net9.0\Quez Linq And Advanced.exe
+E:\ASP.NET Course\Advanced C#\STUDY\Quez Linq And Advanced\Quez Linq And Advanced\bin\Debug\net9.0\Quez Linq And Advanced.deps.json
+E:\ASP.NET Course\Advanced C#\STUDY\Quez Linq And Advanced\Quez Linq And Advanced\bin\Debug\net9.0\Quez Linq And Advanced.runtimeconfig.json
+E:\ASP.NET Course\Advanced C#\STUDY\Quez Linq And Advanced\Quez Linq And Advanced\bin\Debug\net9.0\Quez Linq And Advanced.dll
+E:\ASP.NET Course\Advanced C#\STUDY\Quez Linq And Advanced\Quez Linq And Advanced\bin\Debug\net9.0\Quez Linq And Advanced.pdb
+E:\ASP.NET Course\Advanced C#\STUDY\Quez Linq And Advanced\Quez Linq And Advanced\obj\Debug\net9.0\Quez Linq And Advanced.GeneratedMSBuildEditorConfig.editorconfig
+E:\ASP.NET Course\Advanced C#\STUDY\Quez Linq And Advanced\Quez Linq And Advanced\obj\Debug\net9.0\Quez Linq And Advanced.AssemblyInfoInputs.cache
+E:\ASP.NET Course\Advanced C#\STUDY\Quez Linq And Advanced\Quez Linq And Advanced\obj\Debug\net9.0\Quez Linq And Advanced.AssemblyInfo.cs
+E:\ASP.NET Course\Advanced C#\STUDY\Quez Linq And Advanced\Quez Linq And Advanced\obj\Debug\net9.0\Quez Linq And Advanced.csproj.CoreCompileInputs.cache
+E:\ASP.NET Course\Advanced C#\STUDY\Quez Linq And Advanced\Quez Linq And Advanced\obj\Debug\net9.0\Quez Linq And Advanced.dll
+E:\ASP.NET Course\Advanced C#\STUDY\Quez Linq And Advanced\Quez Linq And Advanced\obj\Debug\net9.0\refint\Quez Linq And Advanced.dll
+E:\ASP.NET Course\Advanced C#\STUDY\Quez Linq And Advanced\Quez Linq And Advanced\obj\Debug\net9.0\Quez Linq And Advanced.pdb
+E:\ASP.NET Course\Advanced C#\STUDY\Quez Linq And Advanced\Quez Linq And Advanced\obj\Debug\net9.0\Quez Linq And Advanced.genruntimeconfig.cache
+E:\ASP.NET Course\Advanced C#\STUDY\Quez Linq And Advanced\Quez Linq And Advanced\obj\Debug\net9.0\ref\Quez Linq And Advanced.dll
+E:\ASP.NET Course\Quez Linq And Advanced\Quez Linq And Advanced\bin\Debug\net9.0\Quez Linq And Advanced.exe
+E:\ASP.NET Course\Quez Linq And Advanced\Quez Linq And Advanced\bin\Debug\net9.0\Quez Linq And Advanced.deps.json
+E:\ASP.NET Course\Quez Linq And Advanced\Quez Linq And Advanced\bin\Debug\net9.0\Quez Linq And Advanced.runtimeconfig.json
+E:\ASP.NET Course\Quez Linq And Advanced\Quez Linq And Advanced\bin\Debug\net9.0\Quez Linq And Advanced.dll
+E:\ASP.NET Course\Quez Linq And Advanced\Quez Linq And Advanced\bin\Debug\net9.0\Quez Linq And Advanced.pdb
+E:\ASP.NET Course\Quez Linq And Advanced\Quez Linq And Advanced\obj\Debug\net9.0\Quez Linq And Advanced.GeneratedMSBuildEditorConfig.editorconfig
+E:\ASP.NET Course\Quez Linq And Advanced\Quez Linq And Advanced\obj\Debug\net9.0\Quez Linq And Advanced.AssemblyInfoInputs.cache
+E:\ASP.NET Course\Quez Linq And Advanced\Quez Linq And Advanced\obj\Debug\net9.0\Quez Linq And Advanced.AssemblyInfo.cs
+E:\ASP.NET Course\Quez Linq And Advanced\Quez Linq And Advanced\obj\Debug\net9.0\Quez Linq And Advanced.csproj.CoreCompileInputs.cache
+E:\ASP.NET Course\Quez Linq And Advanced\Quez Linq And Advanced\obj\Debug\net9.0\Quez Linq And Advanced.dll
+E:\ASP.NET Course\Quez Linq And Advanced\Quez Linq And Advanced\obj\Debug\net9.0\refint\Quez Linq And Advanced.dll
+E:\ASP.NET Course\Quez Linq And Advanced\Quez Linq And Advanced\obj\Debug\net9.0\Quez Linq And Advanced.pdb
+E:\ASP.NET Course\Quez Linq And Advanced\Quez Linq And Advanced\obj\Debug\net9.0\Quez Linq And Advanced.genruntimeconfig.cache
+E:\ASP.NET Course\Quez Linq And Advanced\Quez Linq And Advanced\obj\Debug\net9.0\ref\Quez Linq And Advanced.dll
